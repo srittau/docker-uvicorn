@@ -11,12 +11,6 @@ services:
       context: .
       args:
         - pyversion=3.12
-  py311:
-    image: srittau/uvicorn:3.11
-    build:
-      context: .
-      args:
-        - pyversion=3.11
   latest:
     image: srittau/uvicorn:latest
     build:
