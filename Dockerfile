@@ -1,7 +1,7 @@
-ARG pyversion=3.13
+ARG pyversion=3.14
 FROM python:${pyversion}
-ARG pyversion=3.13
-ENV PYVERSION=${pyversion:-3.13}
+ARG pyversion=3.14
+ENV PYVERSION=${pyversion:-3.14}
 
 # Prepare virtualenv
 RUN mkdir -p /app/log
