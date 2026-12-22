@@ -1,4 +1,10 @@
 services:
+  py315:
+    image: srittau/uvicorn:3.15
+    build:
+      context: .
+      args:
+        - pyversion=3.15
   py314:
     image: srittau/uvicorn:3.14
     build:
@@ -22,4 +28,4 @@ services:
     build:
       context: .
       args:
-        - pyversion=3.14
+        - pyversion=3.15
